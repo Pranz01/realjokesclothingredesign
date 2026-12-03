@@ -1,0 +1,271 @@
+.about-hero {
+  overflow: hidden;
+  background: #f0eee7;
+}
+
+.about-hero-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 3rem;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.about-eyebrow {
+  margin-bottom: 0.85rem;
+  color: #bd3e21;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.about-hero h1 {
+  margin: 0;
+  font-size: clamp(3.5rem, 6.6vw, 6.2rem);
+  font-weight: 700;
+  letter-spacing: -0.075em;
+  line-height: 0.93;
+}
+
+.about-hero h1 em,
+.about-origin h2 em,
+.about-section-title em,
+.about-cta h2 em {
+  color: #d9512d;
+  font-style: normal;
+}
+
+.about-hero-copy > p:last-child {
+  max-width: 27rem;
+  margin: 1.35rem 0 0;
+  color: #66635d;
+  line-height: 1.8;
+}
+
+.about-hero-image {
+  position: relative;
+  height: clamp(300px, 40vw, 450px);
+  overflow: hidden;
+  background: #d9d5cc;
+}
+
+.about-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 37%;
+}
+
+.about-hero-image figcaption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 2.5rem 1rem 0.9rem;
+  background: linear-gradient(transparent, #17161375);
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.about-origin {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+.about-origin h2,
+.about-section-title {
+  margin: 0;
+  font-size: clamp(2.7rem, 5vw, 4.3rem);
+  font-weight: 700;
+  letter-spacing: -0.07em;
+  line-height: 0.98;
+}
+
+.about-origin-copy > p {
+  color: #58564f;
+  font-size: 1rem;
+  line-height: 1.9;
+}
+
+.about-location-note {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  border-top: 1px solid #ddd9d0;
+  margin-top: 1.7rem;
+  padding-top: 1rem;
+}
+
+.about-location-note > span {
+  color: #d9512d;
+  font-size: 1.7rem;
+}
+
+.about-location-note p {
+  margin: 0;
+  color: #66635d;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.about-location-note strong {
+  color: #262520;
+}
+
+.about-people-section {
+  background: #f0eee7;
+}
+
+.about-person-card {
+  display: flex;
+  gap: 1.1rem;
+  align-items: flex-start;
+  padding: clamp(1.2rem, 3vw, 2rem);
+  background: #fff;
+}
+
+.about-person-avatar {
+  display: grid;
+  width: 64px;
+  height: 64px;
+  flex: 0 0 64px;
+  place-items: center;
+  transform: rotate(-5deg);
+  border-radius: 50%;
+  background: #f2c14e;
+  color: #262520;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.about-person-role {
+  margin: 0 0 0.4rem;
+  color: #bd3e21;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.about-person-card h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.about-known-as {
+  margin: 0.25rem 0 0;
+  color: #77746d;
+  font-size: 0.8rem;
+}
+
+.about-person-description {
+  margin: 0.7rem 0 0;
+  color: #68665f;
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+
+.about-attribution {
+  margin: 1rem 0 0;
+  color: #77746d;
+  font-size: 0.7rem;
+}
+
+.about-values {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+.about-value-card {
+  border-top: 1px solid #242320;
+  padding-top: 0.9rem;
+}
+
+.about-value-card > span {
+  color: #bd3e21;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.about-value-card h3 {
+  margin: 2rem 0 0.5rem;
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.about-value-card p {
+  max-width: 17rem;
+  margin: 0;
+  color: #6b6962;
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+
+.about-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  border-top: 1px solid #ddd9d0;
+  color: #77746d;
+  font-size: 0.72rem;
+}
+
+.about-sources span {
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.about-sources a {
+  color: #55534d;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.about-sources a:hover {
+  color: #bd3e21;
+}
+
+.about-cta {
+  background: #f2c14e;
+}
+
+.about-cta .about-eyebrow {
+  color: #76520c;
+}
+
+.about-cta h2 {
+  margin: 0;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  letter-spacing: -0.07em;
+  line-height: 0.98;
+}
+
+@media (max-width: 767.98px) {
+  .about-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding-top: 3rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .about-hero h1 {
+    font-size: clamp(3.5rem, 14vw, 5.1rem);
+  }
+
+  .about-hero-image {
+    height: min(105vw, 400px);
+  }
+
+  .about-origin,
+  .about-values {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+}
