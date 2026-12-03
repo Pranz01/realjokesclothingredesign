@@ -21,6 +21,16 @@ body {
   min-height: 100vh;
 }
 
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-route {
+  flex: 1;
+}
+
 a {
   text-decoration: none;
 }

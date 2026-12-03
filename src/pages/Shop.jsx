@@ -3,18 +3,13 @@ import ProductCard from "../components/ProductCard.jsx";
 import { productCategories, products } from "../data/products.js";
 import "./Shop.css";
 
-function Shop() {
+function Shop({ onAdd, bagCount }) {
   const [activeCategory, setActiveCategory] = useState("All pieces");
-  const [bagCount, setBagCount] = useState(0);
 
   const visibleProducts = useMemo(() => {
     if (activeCategory === "All pieces") return products;
     return products.filter((product) => product.category === activeCategory);
   }, [activeCategory]);
-
-  function addToBag() {
-    setBagCount((count) => count + 1);
-  }
 
   return (
     <main className="container shop-page">
@@ -58,7 +53,7 @@ function Shop() {
         <div className="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
           {visibleProducts.map((product) => (
             <div className="col" key={product.id}>
-              <ProductCard product={product} onAdd={addToBag} />
+              <ProductCard product={product} onAdd={onAdd} />
             </div>
           ))}
         </div>

@@ -1,0 +1,135 @@
+.announcement-bar {
+  min-height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.75rem;
+  background: #f2c14e;
+  color: #201f1c;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-align: center;
+}
+
+.announcement-bar span {
+  color: #bd3e21;
+}
+
+.site-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+  padding-block: 0.8rem;
+}
+
+.site-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1;
+}
+
+.site-brand-mark {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  transform: rotate(-5deg);
+  background: #e6532d;
+  color: #fff;
+  letter-spacing: -0.08em;
+}
+
+.site-brand-subtitle {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.55rem;
+  letter-spacing: 0.25em;
+}
+
+.site-nav-links {
+  gap: clamp(0.6rem, 2vw, 1.8rem);
+}
+
+.site-nav-links .nav-link {
+  position: relative;
+  width: fit-content;
+  color: #dedbd6;
+  font-size: 0.85rem;
+}
+
+.site-nav-links .nav-link:hover,
+.site-nav-links .nav-link.active {
+  color: #fff;
+}
+
+.site-nav-links .nav-link.active::after {
+  position: absolute;
+  right: 0.5rem;
+  bottom: 0.2rem;
+  left: 0.5rem;
+  height: 2px;
+  background: #f2c14e;
+  content: "";
+}
+
+.site-bag-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.site-bag-link:hover {
+  color: #f2c14e;
+}
+
+.site-bag-count {
+  display: grid;
+  width: 25px;
+  height: 25px;
+  place-items: center;
+  border: 1px solid #ffffff70;
+  border-radius: 50%;
+  font-size: 0.7rem;
+}
+
+@media (max-width: 991.98px) {
+  .site-navbar .navbar-collapse {
+    padding-top: 0.75rem;
+  }
+
+  .site-nav-links {
+    align-items: flex-start;
+    gap: 0.1rem;
+  }
+
+  .site-nav-links .nav-link.active::after {
+    right: auto;
+    bottom: 0.35rem;
+    width: 1.5rem;
+  }
+
+  .site-bag-link {
+    margin-top: 0.6rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .announcement-bar {
+    font-size: 0.55rem;
+    letter-spacing: 0.06em;
+  }
+
+  .site-brand {
+    font-size: 0.78rem;
+  }
+}
